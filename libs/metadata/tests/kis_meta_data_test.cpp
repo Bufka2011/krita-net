@@ -6,13 +6,18 @@
 
 #include "kis_meta_data_test.h"
 
+#include <QBuffer>
+
 #include <simpletest.h>
 #include "kis_meta_data_entry.h"
 #include "kis_meta_data_filter_registry.h"
 #include "kis_meta_data_value.h"
 #include "kis_meta_data_schema.h"
+#include "kis_meta_data_schema_type_info_context.h"
 #include "kis_meta_data_schema_registry.h"
 #include "kis_meta_data_store.h"
+#include "kis_meta_data_io_backend.h"
+#include "kis_meta_data_backend_registry.h"
 #include "kis_meta_data_type_info.h"
 #include "kis_meta_data_type_info_p.h"
 #include "kis_meta_data_parser.h"
@@ -21,6 +26,47 @@
 #include <kistest.h>
 
 using namespace KisMetaData;
+
+struct CustomStruct {
+    int customValue1 {0};
+};
+
+Q_DECLARE_METATYPE(CustomStruct)
+
+KisMetaData::Value createValue(const QString &valueType, int seed = 0, int baseValue = 42)
+{
+    KisMetaData::Value value;
+
+    if (valueType == "int") {
+        value = KisMetaData::Value(baseValue);
+    } else if (valueType == "double") {
+        value = KisMetaData::Value(qreal(baseValue) / 100.0);
+    } else if (valueType == "string") {
+        value = KisMetaData::Value(QString("test-string-%1").arg(baseValue));
+    } else if (valueType == "olist") {
+        QList<KisMetaData::Value> list;
+        list << KisMetaData::Value(baseValue);
+        list << KisMetaData::Value(baseValue + 1);
+        list << KisMetaData::Value(baseValue + 2);
+        value = KisMetaData::Value(list, KisMetaData::Value::OrderedArray);
+    } else if (valueType == "ulist") {
+        QList<KisMetaData::Value> list;
+        list << KisMetaData::Value(baseValue + ((seed + 0) % 3));
+        list << KisMetaData::Value(baseValue + ((seed + 1) % 3));
+        list << KisMetaData::Value(baseValue + ((seed + 2) % 3));
+        value = KisMetaData::Value(list, KisMetaData::Value::UnorderedArray);
+    } else if (valueType == "struct") {
+        QMap<QString, KisMetaData::Value> map;
+        map.insert("value1", KisMetaData::Value(baseValue));
+        map.insert("value2", KisMetaData::Value(baseValue + 1));
+        map.insert("value3", KisMetaData::Value(baseValue + 2));
+        value = KisMetaData::Value(map);
+    } else if (valueType == "rational") {
+        value = KisMetaData::Rational(baseValue, baseValue + 1);
+    }
+
+    return value;
+}
 
 KisMetaData::Value KisMetaDataTest::createRationalValue()
 {
@@ -156,31 +202,62 @@ void KisMetaDataTest::testValueCreation()
     }
 }
 
-void KisMetaDataTest::testValueEquality()
+void KisMetaDataTest::testValueEquality_data()
 {
-    QVERIFY(createRationalValue() == createRationalValue());
-    QVERIFY(createIntegerValue() == createIntegerValue());
-    QVERIFY(createStringValue() == createStringValue());
-    QVERIFY(createListValue() == createListValue());
+    QTest::addColumn<QString>("valueType");
+    QTest::addRow("int") << "int";
+    QTest::addRow("double") << "double";
+    QTest::addRow("string") << "string";
+    QTest::addRow("olist") << "olist";
+    QTest::addRow("ulist") << "ulist";
+    QTest::addRow("struct") << "struct";
+    QTest::addRow("rational") << "rational";
 }
 
+void KisMetaDataTest::testValueEquality()
+{
+    QFETCH(QString, valueType);
 
-#define TEST_VALUE_COPY(func) \
-    { \
-        Value v1 = func(); \
-        Value v2(v1); \
-        Value v3 = v1; \
-        QCOMPARE(v1, v2); \
-        QCOMPARE(v1, v3); \
-    }
+    Value lhsValue = createValue(valueType, 0);
+    Value rhsValue = createValue(valueType, 1);
+
+    QCOMPARE(lhsValue, rhsValue);
+}
+
+void KisMetaDataTest::testValueAssign_data()
+{
+    testValueEquality_data();
+}
+
+void KisMetaDataTest::testValueAssign()
+{
+    QFETCH(QString, valueType);
+
+    Value lhsValue = createValue(valueType, 0, 42);
+    Value rhsValue = createValue(valueType, 0, 43);
+
+    QVERIFY(lhsValue != rhsValue);
+
+    lhsValue = rhsValue;
+
+    QVERIFY(lhsValue == rhsValue);
+}
+
+void KisMetaDataTest::testValueCopy_data()
+{
+    testValueEquality_data();
+}
 
 void KisMetaDataTest::testValueCopy()
 {
-    TEST_VALUE_COPY(createRationalValue);
-    TEST_VALUE_COPY(createIntegerValue);
-    TEST_VALUE_COPY(createStringValue);
-    TEST_VALUE_COPY(createListValue);
+    QFETCH(QString, valueType);
+
+    Value rhsValue = createValue(valueType, 0, 42);
+    Value lhsValue(rhsValue);
+
+    QVERIFY(lhsValue == rhsValue);
 }
+
 void KisMetaDataTest::testEntry()
 {
     const Schema* schema = SchemaRegistry::instance()->schemaFromUri(KisMetaData::Schema::TIFFSchemaUri);
@@ -251,53 +328,55 @@ void KisMetaDataTest::testFilters()
 
 void KisMetaDataTest::testTypeInfo()
 {
-    QVERIFY(TypeInfo::Private::Boolean->propertyType() == TypeInfo::BooleanType);
-    QVERIFY(TypeInfo::Private::Boolean->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::Boolean->choices().size() == 0);
-    QVERIFY(TypeInfo::Private::Boolean->hasCorrectType(Value(true)));
-    QVERIFY(!TypeInfo::Private::Boolean->hasCorrectType(createIntegerValue()));
-    QVERIFY(!TypeInfo::Private::Boolean->hasCorrectType(createStringValue()));
-    QVERIFY(!TypeInfo::Private::Boolean->hasCorrectType(createListValue()));
+    KisMetaData::SchemaTypeInfoContext context;
 
-    QVERIFY(TypeInfo::Private::Integer->propertyType() == TypeInfo::IntegerType);
-    QVERIFY(TypeInfo::Private::Integer->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::Integer->choices().size() == 0);
-    QVERIFY(!TypeInfo::Private::Integer->hasCorrectType(Value(true)));
-    QVERIFY(TypeInfo::Private::Integer->hasCorrectType(createIntegerValue()));
-    QVERIFY(!TypeInfo::Private::Integer->hasCorrectType(createStringValue()));
-    QVERIFY(!TypeInfo::Private::Integer->hasCorrectType(createListValue()));
+    QVERIFY(context.boolean()->propertyType() == TypeInfo::BooleanType);
+    QVERIFY(context.boolean()->embeddedPropertyType() == 0);
+    QVERIFY(context.boolean()->choices().size() == 0);
+    QVERIFY(context.boolean()->hasCorrectType(Value(true)));
+    QVERIFY(!context.boolean()->hasCorrectType(createIntegerValue()));
+    QVERIFY(!context.boolean()->hasCorrectType(createStringValue()));
+    QVERIFY(!context.boolean()->hasCorrectType(createListValue()));
 
-    QVERIFY(TypeInfo::Private::Text->propertyType() == TypeInfo::TextType);
-    QVERIFY(TypeInfo::Private::Text->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::Text->choices().size() == 0);
-    QVERIFY(!TypeInfo::Private::Text->hasCorrectType(Value(true)));
-    QVERIFY(!TypeInfo::Private::Text->hasCorrectType(createIntegerValue()));
-    QVERIFY(TypeInfo::Private::Text->hasCorrectType(createStringValue()));
-    QVERIFY(!TypeInfo::Private::Text->hasCorrectType(createListValue()));
+    QVERIFY(context.integer()->propertyType() == TypeInfo::IntegerType);
+    QVERIFY(context.integer()->embeddedPropertyType() == 0);
+    QVERIFY(context.integer()->choices().size() == 0);
+    QVERIFY(!context.integer()->hasCorrectType(Value(true)));
+    QVERIFY(context.integer()->hasCorrectType(createIntegerValue()));
+    QVERIFY(!context.integer()->hasCorrectType(createStringValue()));
+    QVERIFY(!context.integer()->hasCorrectType(createListValue()));
 
-    QVERIFY(TypeInfo::Private::Date->propertyType() == TypeInfo::DateType);
-    QVERIFY(TypeInfo::Private::Date->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::Date->choices().size() == 0);
-    QVERIFY(TypeInfo::Private::Date->hasCorrectType(Value(QDateTime())));
-    QVERIFY(!TypeInfo::Private::Date->hasCorrectType(createIntegerValue()));
-    QVERIFY(!TypeInfo::Private::Date->hasCorrectType(createStringValue()));
-    QVERIFY(!TypeInfo::Private::Date->hasCorrectType(createListValue()));
+    QVERIFY(context.text()->propertyType() == TypeInfo::TextType);
+    QVERIFY(context.text()->embeddedPropertyType() == 0);
+    QVERIFY(context.text()->choices().size() == 0);
+    QVERIFY(!context.text()->hasCorrectType(Value(true)));
+    QVERIFY(!context.text()->hasCorrectType(createIntegerValue()));
+    QVERIFY(context.text()->hasCorrectType(createStringValue()));
+    QVERIFY(!context.text()->hasCorrectType(createListValue()));
 
-    QVERIFY(TypeInfo::Private::Rational->propertyType() == TypeInfo::RationalType);
-    QVERIFY(TypeInfo::Private::Rational->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::Rational->choices().size() == 0);
-    QVERIFY(TypeInfo::Private::Rational->hasCorrectType(createRationalValue()));
-    QVERIFY(!TypeInfo::Private::Rational->hasCorrectType(createIntegerValue()));
-    QVERIFY(!TypeInfo::Private::Rational->hasCorrectType(createStringValue()));
-    QVERIFY(!TypeInfo::Private::Rational->hasCorrectType(createListValue()));
+    QVERIFY(context.date()->propertyType() == TypeInfo::DateType);
+    QVERIFY(context.date()->embeddedPropertyType() == 0);
+    QVERIFY(context.date()->choices().size() == 0);
+    QVERIFY(context.date()->hasCorrectType(Value(QDateTime())));
+    QVERIFY(!context.date()->hasCorrectType(createIntegerValue()));
+    QVERIFY(!context.date()->hasCorrectType(createStringValue()));
+    QVERIFY(!context.date()->hasCorrectType(createListValue()));
 
-    QVERIFY(TypeInfo::Private::GPSCoordinate->propertyType() == TypeInfo::GPSCoordinateType);
-    QVERIFY(TypeInfo::Private::GPSCoordinate->embeddedPropertyType() == 0);
-    QVERIFY(TypeInfo::Private::GPSCoordinate->choices().size() == 0);
+    QVERIFY(context.rational()->propertyType() == TypeInfo::RationalType);
+    QVERIFY(context.rational()->embeddedPropertyType() == 0);
+    QVERIFY(context.rational()->choices().size() == 0);
+    QVERIFY(context.rational()->hasCorrectType(createRationalValue()));
+    QVERIFY(!context.rational()->hasCorrectType(createIntegerValue()));
+    QVERIFY(!context.rational()->hasCorrectType(createStringValue()));
+    QVERIFY(!context.rational()->hasCorrectType(createListValue()));
 
-    QVERIFY(TypeInfo::Private::LangArray->propertyType() == TypeInfo::LangArrayType);
-    QVERIFY(TypeInfo::Private::LangArray->embeddedPropertyType() == TypeInfo::Private::Text);
-    QVERIFY(TypeInfo::Private::LangArray->choices().size() == 0);
+    QVERIFY(context.gpsCoordinate()->propertyType() == TypeInfo::GPSCoordinateType);
+    QVERIFY(context.gpsCoordinate()->embeddedPropertyType() == 0);
+    QVERIFY(context.gpsCoordinate()->choices().size() == 0);
+
+    QVERIFY(context.langArray()->propertyType() == TypeInfo::LangArrayType);
+    QVERIFY(context.langArray()->embeddedPropertyType() == context.text());
+    QVERIFY(context.langArray()->choices().size() == 0);
 
     // Create List of integer Value
     QList< Value > goodIntegerList;
@@ -309,14 +388,14 @@ void KisMetaDataTest::testTypeInfo()
     badIntegerList.push_back(createIntegerValue(12));
 
     // Test OrderedArray
-    const TypeInfo* arrOA1 = TypeInfo::Private::orderedArray(TypeInfo::Private::Integer);
+    TypeInfoCSP arrOA1 = context.orderedArray(context.integer());
     QVERIFY(arrOA1->propertyType() == TypeInfo::OrderedArrayType);
-    QVERIFY(arrOA1->embeddedPropertyType() == TypeInfo::Private::Integer);
+    QVERIFY(arrOA1->embeddedPropertyType() == context.integer());
     QVERIFY(arrOA1->choices().size() == 0);
-    QVERIFY(arrOA1 == TypeInfo::Private::orderedArray(TypeInfo::Private::Integer));
-    const TypeInfo* arrOA2 = TypeInfo::Private::orderedArray(TypeInfo::Private::Text);
+    QVERIFY(arrOA1 == context.orderedArray(context.integer()));
+    TypeInfoCSP arrOA2 = context.orderedArray(context.text());
     QVERIFY(arrOA1 != arrOA2);
-    QVERIFY(arrOA2->embeddedPropertyType() == TypeInfo::Private::Text);
+    QVERIFY(arrOA2->embeddedPropertyType() == context.text());
     QVERIFY(!arrOA1->hasCorrectType(Value(true)));
     QVERIFY(!arrOA1->hasCorrectType(createIntegerValue()));
     QVERIFY(!arrOA1->hasCorrectType(createStringValue()));
@@ -325,14 +404,14 @@ void KisMetaDataTest::testTypeInfo()
     QVERIFY(!arrOA1->hasCorrectType(Value(badIntegerList, Value::OrderedArray)));
 
     // Test UnorderedArray
-    const TypeInfo* arrUOA1 = TypeInfo::Private::unorderedArray(TypeInfo::Private::Integer);
+    TypeInfoCSP arrUOA1 = context.unorderedArray(context.integer());
     QVERIFY(arrUOA1->propertyType() == TypeInfo::UnorderedArrayType);
-    QVERIFY(arrUOA1->embeddedPropertyType() == TypeInfo::Private::Integer);
+    QVERIFY(arrUOA1->embeddedPropertyType() == context.integer());
     QVERIFY(arrUOA1->choices().size() == 0);
-    QVERIFY(arrUOA1 == TypeInfo::Private::unorderedArray(TypeInfo::Private::Integer));
-    const TypeInfo* arrUOA2 = TypeInfo::Private::unorderedArray(TypeInfo::Private::Text);
+    QVERIFY(arrUOA1 == context.unorderedArray(context.integer()));
+    TypeInfoCSP arrUOA2 = context.unorderedArray(context.text());
     QVERIFY(arrUOA1 != arrUOA2);
-    QVERIFY(arrUOA2->embeddedPropertyType() == TypeInfo::Private::Text);
+    QVERIFY(arrUOA2->embeddedPropertyType() == context.text());
     QVERIFY(arrUOA1 != arrOA1);
     QVERIFY(arrUOA2 != arrOA2);
     QVERIFY(!arrUOA1->hasCorrectType(Value(true)));
@@ -343,14 +422,14 @@ void KisMetaDataTest::testTypeInfo()
     QVERIFY(!arrUOA1->hasCorrectType(Value(badIntegerList, Value::UnorderedArray)));
 
     // Test AlternativeArray
-    const TypeInfo* arrAA1 = TypeInfo::Private::alternativeArray(TypeInfo::Private::Integer);
+    TypeInfoCSP arrAA1 = context.alternativeArray(context.integer());
     QVERIFY(arrAA1->propertyType() == TypeInfo::AlternativeArrayType);
-    QVERIFY(arrAA1->embeddedPropertyType() == TypeInfo::Private::Integer);
+    QVERIFY(arrAA1->embeddedPropertyType() == context.integer());
     QVERIFY(arrAA1->choices().size() == 0);
-    QVERIFY(arrAA1 == TypeInfo::Private::alternativeArray(TypeInfo::Private::Integer));
-    const TypeInfo* arrAA2 = TypeInfo::Private::alternativeArray(TypeInfo::Private::Text);
+    QVERIFY(arrAA1 == context.alternativeArray(context.integer()));
+    TypeInfoCSP arrAA2 = context.alternativeArray(context.text());
     QVERIFY(arrAA1 != arrAA2);
-    QVERIFY(arrAA2->embeddedPropertyType() == TypeInfo::Private::Text);
+    QVERIFY(arrAA2->embeddedPropertyType() == context.text());
     QVERIFY(arrAA1 != arrOA1);
     QVERIFY(arrAA1 != arrUOA1);
     QVERIFY(arrAA2 != arrOA2);
@@ -366,9 +445,9 @@ void KisMetaDataTest::testTypeInfo()
     QList< TypeInfo::Choice > choices;
     choices.push_back(TypeInfo::Choice(Value(12), "Hello"));
     choices.push_back(TypeInfo::Choice(Value(42), "World"));
-    const TypeInfo* oChoice = TypeInfo::Private::createChoice(TypeInfo::OpenedChoice, TypeInfo::Private::Integer, choices);
+    TypeInfoCSP oChoice = context.createChoice(TypeInfo::OpenedChoice, context.integer(), choices);
     QVERIFY(oChoice->propertyType() == TypeInfo::OpenedChoice);
-    QVERIFY(oChoice->embeddedPropertyType() == TypeInfo::Private::Integer);
+    QVERIFY(oChoice->embeddedPropertyType() == context.integer());
     QVERIFY(oChoice->choices().size() == 2);
     QVERIFY(oChoice->choices()[0].value() == Value(12));
     QVERIFY(oChoice->choices()[0].hint() == "Hello");
@@ -383,7 +462,7 @@ void KisMetaDataTest::testTypeInfo()
     QVERIFY(!oChoice->hasCorrectType(Value(goodIntegerList, Value::AlternativeArray)));
     QVERIFY(!oChoice->hasCorrectType(Value(badIntegerList, Value::AlternativeArray)));
 
-    const TypeInfo* cChoice = TypeInfo::Private::createChoice(TypeInfo::ClosedChoice, TypeInfo::Private::Integer, choices);
+    TypeInfoCSP cChoice = context.createChoice(TypeInfo::ClosedChoice, context.integer(), choices);
     QVERIFY(cChoice->propertyType() == TypeInfo::ClosedChoice);
     QVERIFY(!cChoice->hasCorrectType(Value(true)));
     QVERIFY(cChoice->hasCorrectType(createIntegerValue(12)));
@@ -407,7 +486,7 @@ void KisMetaDataTest::testSchemaParse()
     const Schema* exifSchema = SchemaRegistry::instance()->schemaFromUri(Schema::EXIFSchemaUri);
     QVERIFY(exifSchema);
 
-    const TypeInfo* colorSpaceType = exifSchema->propertyType("ColorSpace");
+    TypeInfoCSP colorSpaceType = exifSchema->propertyType("ColorSpace");
     QVERIFY(colorSpaceType);
     QVERIFY(colorSpaceType->propertyType() == TypeInfo::ClosedChoice);
     QVERIFY(colorSpaceType->choices().size() == 2);
@@ -433,9 +512,9 @@ void KisMetaDataTest::testSchemaParse()
 
     QVERIFY(exifSchema->propertyType("ISOSpeedRatings"));
     QVERIFY(exifSchema->propertyType("ISOSpeedRatings")->propertyType() == TypeInfo::OrderedArrayType);
-    QVERIFY(exifSchema->propertyType("ISOSpeedRatings")->embeddedPropertyType() == TypeInfo::Private::Integer);
+    QVERIFY(exifSchema->propertyType("ISOSpeedRatings")->embeddedPropertyType()->propertyType() == TypeInfo::IntegerType);
 
-    const TypeInfo* oecfType = exifSchema->propertyType("OECF");
+    TypeInfoCSP oecfType = exifSchema->propertyType("OECF");
     QVERIFY(oecfType);
     QVERIFY(oecfType->propertyType() == TypeInfo::StructureType);
     QVERIFY(oecfType == exifSchema->structure("OECFSFR"));
@@ -452,35 +531,37 @@ void KisMetaDataTest::testSchemaParse()
 
 void KisMetaDataTest::testParser()
 {
-    Value intV = TypeInfo::Private::Integer->parser()->parse("1242");
+    KisMetaData::SchemaTypeInfoContext context;
+
+    Value intV = context.integer()->parser()->parse("1242");
     QVERIFY(intV.type() == Value::Variant);
     QVERIFY(intV.asVariant() == 1242);
     QVERIFY(intV.asVariant().type() == QMetaType::Int);
 
-    Value textV = TypeInfo::Private::Text->parser()->parse("Bouh");
+    Value textV = context.text()->parser()->parse("Bouh");
     QVERIFY(textV.type() == Value::Variant);
     QVERIFY(textV.asVariant() == "Bouh");
     QVERIFY(textV.asVariant().type() == QMetaType::QString);
 
-    Value dateV1 = TypeInfo::Private::Date->parser()->parse("2005-10-31");
+    Value dateV1 = context.date()->parser()->parse("2005-10-31");
     QVERIFY(dateV1.type() == Value::Variant);
     QDateTime d1 = dateV1.asVariant().toDateTime();
     QVERIFY(d1.date().year() == 2005);
     QVERIFY(d1.date().month() == 10);
     QVERIFY(d1.date().day() == 31);
 
-    Value dateV2 = TypeInfo::Private::Date->parser()->parse("2005");
+    Value dateV2 = context.date()->parser()->parse("2005");
     QVERIFY(dateV2.type() == Value::Variant);
     QDateTime d2 = dateV2.asVariant().toDateTime();
     QVERIFY(d2.date().year() == 2005);
 
-    Value dateV3 = TypeInfo::Private::Date->parser()->parse("2005-12");
+    Value dateV3 = context.date()->parser()->parse("2005-12");
     QVERIFY(dateV3.type() == Value::Variant);
     QDateTime d3 = dateV3.asVariant().toDateTime();
     QVERIFY(d3.date().year() == 2005);
     QVERIFY(d3.date().month() == 12);
 
-    Value dateV4 = TypeInfo::Private::Date->parser()->parse("2005-10-31T12:20");
+    Value dateV4 = context.date()->parser()->parse("2005-10-31T12:20");
     QVERIFY(dateV4.type() == Value::Variant);
     QDateTime d4 = dateV4.asVariant().toDateTime();
     QVERIFY(d4.date().year() == 2005);
@@ -489,7 +570,7 @@ void KisMetaDataTest::testParser()
     QVERIFY(d4.time().hour() == 12);
     QVERIFY(d4.time().minute() == 20);
 
-    Value dateV5 = TypeInfo::Private::Date->parser()->parse("2005-10-31T12:20:32");
+    Value dateV5 = context.date()->parser()->parse("2005-10-31T12:20:32");
     QVERIFY(dateV5.type() == Value::Variant);
     QDateTime d5 = dateV5.asVariant().toDateTime();
     QVERIFY(d5.date().year() == 2005);
@@ -499,12 +580,12 @@ void KisMetaDataTest::testParser()
     QVERIFY(d5.time().minute() == 20);
     QVERIFY(d5.time().second() == 32);
 
-    Value rational1 = TypeInfo::Private::Rational->parser()->parse("-10/20");
+    Value rational1 = context.rational()->parser()->parse("-10/20");
     QVERIFY(rational1.type() == Value::Rational);
     QVERIFY(rational1.asRational().numerator == -10);
     QVERIFY(rational1.asRational().denominator == 20);
 
-    Value rational2 = TypeInfo::Private::Rational->parser()->parse("10/20");
+    Value rational2 = context.rational()->parser()->parse("10/20");
     QVERIFY(rational2.type() == Value::Rational);
     QVERIFY(rational2.asRational().numerator == 10);
     QVERIFY(rational2.asRational().denominator == 20);
@@ -565,6 +646,145 @@ void KisMetaDataTest::testValidator()
     QCOMPARE(validator.invalidEntries()[ exif->generateQualifiedName("SensingMethod")].type(), Validator::Reason::INVALID_VALUE);
     store.removeEntry(exif, "SensingMethod");
 
+}
+
+void KisMetaDataTest::testXmpSerialization_data()
+{
+    testValueEquality_data();
+}
+
+void KisMetaDataTest::testXmpSerialization()
+{
+    QFETCH(QString, valueType);
+
+    const KisMetaData::Schema *schema =
+        KisMetaData::SchemaRegistry::instance()
+            ->schemaFromUri(
+                KisMetaData::Schema::XMPSchemaUri
+                );
+
+    QVERIFY(schema);
+
+    KisMetaData::Value value = createValue(valueType, 0);
+    KisMetaData::Entry entry(
+        schema,
+        "myvalue",
+        value);
+
+    KisMetaData::Store store;
+    store.addEntry(entry);
+
+    KisMetaData::IOBackend *backend =
+        KisMetadataBackendRegistry::instance()->value("xmp");
+    KIS_ASSERT(backend);
+    KIS_ASSERT(backend->supportSaving());
+
+    QBuffer buffer;
+
+    {
+        QVERIFY(buffer.open(QIODevice::WriteOnly));
+        QVERIFY(backend->saveTo(&store, &buffer));
+        buffer.close();
+    }
+
+    {
+        KisMetaData::Store loadedStore;
+        QVERIFY(buffer.open(QIODevice::ReadOnly));
+        QVERIFY(backend->loadFrom(&loadedStore, &buffer));
+
+        QVERIFY(loadedStore.containsEntry(KisMetaData::Schema::XMPSchemaUri, "myvalue"));
+        KisMetaData::Entry loadedEntry = loadedStore.getEntry(KisMetaData::Schema::XMPSchemaUri, "myvalue");
+        QVERIFY(loadedEntry.isValid());
+
+        KisMetaData::Value loadedValue = loadedEntry.value();
+
+        QEXPECT_FAIL("rational", "Rational values lose their type when saved into XMP", Abort);
+        QCOMPARE(loadedValue.type(), value.type());
+
+        // ref value uses a different seed to randomize the unordered lists
+        KisMetaData::Value refValue = createValue(valueType, 1);
+        QCOMPARE(value, refValue);
+        buffer.close();
+    }
+}
+
+void KisMetaDataTest::testXmpRejectedSerialization_data()
+{
+    QTest::addColumn<QString>("valueType");
+    QTest::addColumn<bool>("canSave");
+
+    QTest::addRow("qcolor") << "qcolor" << true;
+    QTest::addRow("map-of-ints") << "map-of-ints" << false;
+    QTest::addRow("list-of-ints") << "list-of-ints" << false;
+    QTest::addRow("custom-struct") << "custom-struct" << false;
+}
+
+void KisMetaDataTest::testXmpRejectedSerialization()
+{
+    QFETCH(QString, valueType);
+    QFETCH(bool, canSave);
+
+    const KisMetaData::Schema *schema =
+        KisMetaData::SchemaRegistry::instance()
+            ->schemaFromUri(
+                KisMetaData::Schema::XMPSchemaUri
+                );
+
+    KIS_ASSERT(schema);
+
+    KisMetaData::Value value;
+
+    if (valueType == "qcolor") {
+        value = KisMetaData::Value(QVariant::fromValue(QColor(Qt::yellow)));
+    } else if (valueType == "map-of-ints") {
+        QMap<QString, int> map;
+        map.insert("value1", 1);
+        map.insert("value2", 2);
+        map.insert("value3", 3);
+        value = KisMetaData::Value(QVariant::fromValue(map));
+    } else if (valueType == "list-of-ints") {
+        QList<int> list = {1, 2, 3};
+        value = KisMetaData::Value(QVariant::fromValue(list));
+    } else if (valueType == "custom-struct") {
+        value = KisMetaData::Value(QVariant::fromValue(CustomStruct()));
+    }
+
+    KisMetaData::Entry entry(
+        schema,
+        "myvalue",
+        value);
+
+    KisMetaData::Store store;
+    store.addEntry(entry);
+
+    KisMetaData::IOBackend *backend =
+        KisMetadataBackendRegistry::instance()->value("xmp");
+    KIS_ASSERT(backend);
+    KIS_ASSERT(backend->supportSaving());
+
+
+    const auto failedEntries = backend->canSaveStore(&store);
+
+    if (canSave) {
+        QVERIFY(failedEntries.isEmpty());
+    } else {
+        QCOMPARE(failedEntries, {entry.qualifiedName()});
+    }
+
+    {
+        QBuffer buffer;
+
+        buffer.open(QIODevice::WriteOnly);
+        KIS_ASSERT(buffer.isOpen());
+
+        const bool saveResult = backend->saveTo(&store, &buffer);
+
+        // for historical reasons we still return true as a result of the
+        // save operation... the error can be caught only with canSaveStore()
+        QCOMPARE(saveResult, true);
+
+        buffer.close();
+    }
 }
 
 KISTEST_MAIN(KisMetaDataTest)

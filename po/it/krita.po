@@ -32,8 +32,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
-"PO-Revision-Date: 2026-12-07 19:15+0100\n"
+"POT-Creation-Date: 2026-12-24 00:57+0000\n"
+"PO-Revision-Date: 2026-12-19 18:39+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -41,7 +41,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -7905,7 +7905,7 @@ msgstr "Sposta la forma più indietro nella catena."
 #, kde-format
 msgctxt "action"
 msgid "Later In Chain"
-msgstr "Successiva nella catena."
+msgstr "Successiva nella catena"
 
 #. i18n: context: toolTip @ Action (flow_shape_order_later), Actions (Interaction Tool), ActionCollection (Tools)
 #: krita/data/actions/InteractionTool.action:401
@@ -11147,7 +11147,7 @@ msgid ""
 "right"
 msgstr ""
 "Inserisci colonna alla sinistra della selezione, spostando la coda "
-"dell'animazione alla destra."
+"dell'animazione alla destra"
 
 #. i18n: context: text @ Action (insert_column_right), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2191
@@ -11165,7 +11165,7 @@ msgid ""
 "right"
 msgstr ""
 "Inserisci colonna alla destra della selezione, spostando la coda "
-"dell'animazione alla destra."
+"dell'animazione alla destra"
 
 #. i18n: context: text @ Action (insert_multiple_columns), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2203
@@ -12659,7 +12659,7 @@ msgstr "&Salva l'unione..."
 #, kde-format
 msgctxt "action"
 msgid "Save Merged"
-msgstr "Salva l'unione..."
+msgstr "Salva l'unione"
 
 #. i18n: context: text @ Action (layersplit), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3298
@@ -12999,7 +12999,7 @@ msgstr "&Array di cloni..."
 #, kde-format
 msgctxt "action"
 msgid "Clones Array"
-msgstr "&Array di cloni..."
+msgstr "Array di cloni"
 
 #. i18n: context: text @ Action (EditLayerMetaData), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3538
@@ -13243,14 +13243,14 @@ msgstr "Imposta copia &da..."
 #, kde-format
 msgctxt "action"
 msgid "Set the source for the selected clone layers"
-msgstr "Imposta la sorgente per i livelli clone selezionati."
+msgstr "Imposta la sorgente per i livelli clone selezionati"
 
 #. i18n: context: iconText @ Action (set-copy-from), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3717
 #, kde-format
 msgctxt "action"
 msgid "Set Copy From"
-msgstr "Imposta copia da..."
+msgstr "Imposta copia da"
 
 #. i18n: context: text @ Action (create_reference_image_from_active_layer), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: toolTip @ Action (create_reference_image_from_active_layer), Actions (Layers), ActionCollection (Krita)
@@ -13448,7 +13448,7 @@ msgstr "Script"
 msgid "Setti&ngs"
 msgstr "Impostazio&ni"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -14716,7 +14716,7 @@ msgctxt "action"
 msgid "Reset zoom, rotation, and mirroring to their default states."
 msgstr ""
 "Riporta l'ingrandimento, la rotazione e il rispecchiamento al loro stato "
-"originale"
+"originale."
 
 #. i18n: context: text @ Action (view_print_size), Actions (View), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (view_print_size), Actions (View), ActionCollection (Menu)
@@ -14789,7 +14789,7 @@ msgid ""
 "cause subtle performance slowdown"
 msgstr ""
 "I righelli tracceranno la posizione attuale del mouse e la mostreranno sullo "
-"schermo. Si potrebbero verifica dei leggeri cali di prestazione."
+"schermo. Si potrebbero verifica dei leggeri cali di prestazione"
 
 #. i18n: context: text @ Action (view_show_guides), Actions (View), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (view_show_guides), Actions (View), ActionCollection (Menu)
@@ -15336,7 +15336,7 @@ msgstr "Cambia immagine a &nuova dimensione..."
 #, kde-format
 msgctxt "action"
 msgid "Scale Image To New Size"
-msgstr "Cambia l'immagine a nuova dimensione..."
+msgstr "Cambia l'immagine a nuova dimensione"
 
 #. i18n: context: text @ Action (offsetimage), Actions (Image), ActionCollection (Menu)
 #: krita/kritamenu.action:1329
@@ -15377,7 +15377,7 @@ msgstr "Ridimensiona la tela"
 #, kde-format
 msgctxt "action"
 msgid "Im&age Split "
-msgstr "Divisione imm&agine"
+msgstr "Divisione imm&agine "
 
 #. i18n: context: toolTip @ Action (imagesplit), Actions (Image), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (imagesplit), Actions (Image), ActionCollection (Menu)
@@ -16195,7 +16195,7 @@ msgstr "Manuale di Krita"
 #: krita/kritamenu.action:1943
 #, kde-format
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "Segnalazione e&rrori..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -16205,8 +16205,8 @@ msgstr "Segnalazione e&rrori..."
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
 #, kde-format
 msgctxt "action"
-msgid "Report Bug"
-msgstr "Segnalazione errori"
+msgid "Report bugs or other issues"
+msgstr "Segnala errori o p&roposte"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -16652,7 +16652,7 @@ msgstr ""
 #: libs/brush/KisBrushTypeMetaDataFixup.cpp:35
 #, kde-format
 msgid "Could not access brush tip metadata"
-msgstr "Impossibile accedere ai metadati della punta del pennello."
+msgstr "Impossibile accedere ai metadati della punta del pennello"
 
 #: libs/command/kundo2group.cpp:359 libs/command/kundo2stack.cpp:1145
 #, kde-format
@@ -16948,7 +16948,7 @@ msgstr "Il salvataggio di KoShapeLayer in html non è ancora implementato."
 #: libs/flake/html/HtmlWriter.cpp:76
 #, kde-format
 msgid "KoShapeGroup to html is not implemented yet!"
-msgstr "KoShapeGroup in html non è ancora implementato."
+msgstr "KoShapeGroup in HTML non è ancora implementato."
 
 #: libs/flake/html/HtmlWriter.cpp:82
 #, kde-format
@@ -21506,7 +21506,7 @@ msgstr "Dimensione"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -22992,8 +22992,8 @@ msgstr ""
 "fusione, per esempio mettendo assieme gli elenchi di autori, o mantenendo "
 "informazioni fotografiche identiche..."
 
-#: libs/metadata/kis_meta_data_value.cc:404
-#: libs/metadata/kis_meta_data_value.cc:443
+#: libs/metadata/kis_meta_data_value.cc:401
+#: libs/metadata/kis_meta_data_value.cc:445
 #, kde-format
 msgid "Invalid value."
 msgstr "Valore non valido."
@@ -24320,10 +24320,10 @@ msgstr "Risorse locali"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -26903,7 +26903,7 @@ msgid ""
 "to avoid color banding!"
 msgstr ""
 "ATTENZIONE: è stata attivata la modalità HDR su una superficie che funziona "
-"a in 8 bit.\n"
+"a 8 bit.\n"
 "Attiva la modalità a 10 bit nella finestra di dialogo delle Preferenze di "
 "Krita e riavvia il programma per evitare il banding dei colori."
 
@@ -27175,7 +27175,7 @@ msgstr "Valter Mura,Luigi Toscano,Vincenzo Reale,Federico Zenith"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "valtermura@gmail.com,luigi.toscano@tiscali.it,smart2128vr@gmail.com,"
+msgstr "valtermura@gmail.com,,,"
 
 #: libs/ui/dialogs/kis_about_application.cpp:109
 #, kde-format
@@ -28073,18 +28073,16 @@ msgid " fps"
 msgstr " fps"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Predefinito"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (software)"
+msgstr "X11 (stabile)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -28093,13 +28091,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Stabile possiede il corretto supporto per le tavolette grafiche ma potrebbe "
+"mancare dell'adeguata gestione del colore durante l'utilizzo sui desktop "
+"Wayland tramite il livello di compatibilità XWayland."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
-#, fuzzy, kde-format
-#| msgid "DeltaXML (Experimental)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr "DeltaXML (Sperimentale)"
+msgstr "Wayland (sperimentale)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -28108,19 +28108,23 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Sperimentale, potrebbe avere problemi col supporto per le tavolette "
+"grafiche, possiede la corretta gestione dei colori sui desktop Wayland, è "
+"richiesta per il supporto HDR."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
-msgstr "Sconosciuta"
+msgstr "Sconosciuto"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2380
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
 msgstr ""
+"<p>Seleziona un protocollo di visualizzazione preferito. Richiede il riavvio."
+"</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -28902,7 +28906,7 @@ msgstr "Nuovo nome:"
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, kde-format
 msgid "Support Krita"
@@ -29046,7 +29050,7 @@ msgid "Start"
 msgstr "Inizia"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr "DEV BUILD"
@@ -29086,37 +29090,37 @@ msgid "Community"
 msgstr "Comunità"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, kde-format
 msgid "User Manual"
 msgstr "Manuale utente"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr "Fornito da KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, kde-format
 msgid "Source Code"
 msgstr "Codice sorgente"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, kde-format
 msgid "Getting Started"
 msgstr "Per cominciare"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, kde-format
 msgid "User Community"
 msgstr "Comunità utenti"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, kde-format
 msgid "Krita Website"
 msgstr "Sito web di Krita"
@@ -29181,7 +29185,7 @@ msgid "Show details"
 msgstr "Mostra i dettagli"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -29191,7 +29195,7 @@ msgstr ""
 "devi avere una connessione Internet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, kde-format
 msgid "Automatically check for updates"
 msgstr "Controlla automaticamente gli aggiornamenti"
@@ -29254,7 +29258,7 @@ msgid "Manage Supporter Benefits"
 msgstr "Gestisci vantaggi sostenitori"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, kde-format
 msgid "Support Krita!"
 msgstr "Sostieni Krita!"
@@ -29670,8 +29674,7 @@ msgstr "Usa modello del colore predefinito per le nuove immagini"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Quando si incolla in Krita da altre applicazioni"
 
@@ -29734,23 +29737,22 @@ msgstr "Profilo del colore per i file EXR importati:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Quando si incolla in Krita da altre applicazioni"
+msgstr "Quando si preleva il colore da altre applicazioni"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Diretta (raccomandato)"
+msgstr "Presumi sRGB (raccomandato)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Presum Rec 709 con gamma 2.2 (potrebbe essere necessario per alcuni desktop)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -30067,18 +30069,15 @@ msgstr "Accelerazione della tela"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Spazio preferito"
+msgstr "Protocollo di visualizzazione preferito:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Formato di visualizzazione attuale"
+msgstr "Protocollo di visualizzazione attuale:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -30708,7 +30707,7 @@ msgstr "Crea copia di sicurezza al salvataggio"
 #: libs/ui/forms/wdggeneralsettings.ui:118
 #, kde-format
 msgid "Backup File Location"
-msgstr "Posizione della copia di sicurezza:"
+msgstr "Posizione della copia di sicurezza"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbBackupFileLocation)
 #: libs/ui/forms/wdggeneralsettings.ui:126
@@ -30726,7 +30725,7 @@ msgstr "Cartella utente"
 #: libs/ui/forms/wdggeneralsettings.ui:136
 #, kde-format
 msgid "Temporary File Location"
-msgstr "Posizione dei file temporanei:"
+msgstr "Posizione dei file temporanei"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: libs/ui/forms/wdggeneralsettings.ui:144
@@ -30795,7 +30794,7 @@ msgstr "Ritaglia i fotogrammi quando importi animazioni"
 #: libs/ui/forms/wdggeneralsettings.ui:230
 #, kde-format
 msgid "Default Export Filetype: "
-msgstr "Tipo file di esportazione predefinito:"
+msgstr "Tipo file di esportazione predefinito: "
 
 #. i18n: ectx: attribute (title), widget (QWidget, Pasting)
 #: libs/ui/forms/wdggeneralsettings.ui:244
@@ -30895,7 +30894,7 @@ msgstr "Mostra i messaggi a comparsa sulla tela"
 #: libs/ui/forms/wdggeneralsettings.ui:348
 #, kde-format
 msgid "Zoom Margin Size:"
-msgstr "Dimensione margine dell'ingrandimento: "
+msgstr "Dimensione margine dell'ingrandimento:"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, intZoomMarginSize)
 #: libs/ui/forms/wdggeneralsettings.ui:358
@@ -30934,7 +30933,7 @@ msgstr "Immagine di sfondo (ignora i colori):"
 #: libs/ui/forms/wdggeneralsettings.ui:465
 #, kde-format
 msgid "Window Background:"
-msgstr "Sfondo della finestra"
+msgstr "Sfondo della finestra:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_chkRubberBand)
 #: libs/ui/forms/wdggeneralsettings.ui:491
@@ -31603,7 +31602,7 @@ msgstr ""
 #: libs/ui/forms/wdggeneralsettings.ui:1856
 #, kde-format
 msgid "Change…"
-msgstr "Modifica..."
+msgstr "Modifica…"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lblSplashTitle)
 #: libs/ui/forms/wdggeneralsettings.ui:1878
@@ -31775,7 +31774,7 @@ msgstr "Converti lo spazio dei colori dei livelli immagine"
 #: libs/ui/forms/wdgimageproperties.ui:272
 #, kde-format
 msgid "Softproofing"
-msgstr "Prova colore..."
+msgstr "Prova colore"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSaveProofing)
 #: libs/ui/forms/wdgimageproperties.ui:278
@@ -32359,7 +32358,7 @@ msgid ""
 "reconfigured in `Image > Properties.`"
 msgstr ""
 "Usa il colore di sfondo e l'opacità come colore della tela di base. Può "
-"essere riconfigurato in «Immagine > Proprietà»."
+"essere riconfigurato in `Immagine > Proprietà`."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioBackgroundAsProjection)
 #: libs/ui/forms/wdgnewimage.ui:570
@@ -33823,7 +33822,7 @@ msgid ""
 "Amount of smoothing Krita should do to speed sensor. This value is very "
 "hardware-dependent"
 msgstr ""
-"Quantità di smussatura Krita deve eseguire per velocizzare il sensore. "
+"Quantità di smussatura che Krita deve eseguire per velocizzare il sensore. "
 "Questo valore dipende molto dall'hardware."
 
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, tiltDirectionOffsetAngle)
@@ -37304,7 +37303,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "Rimozione del campione di colori"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -37317,14 +37316,14 @@ msgid "Color %1"
 msgstr "Colore %1"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new Color Swatch"
 msgstr "Aggiungi un nuovo campione di colori"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -37336,31 +37335,31 @@ msgstr ""
 "chiamato colore a retinatura."
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, kde-format
 msgid "Swatch ID:"
 msgstr "ID campione:"
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, kde-format
 msgid "Color swatch name:"
 msgstr "Nome del campione colori:"
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, kde-format
 msgctxt "Color as the Color of a Swatch in a Palette"
 msgid "Color:"
 msgstr "Colore:"
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, kde-format
 msgid "Spot color:"
 msgstr "Colore a tinta piatta:"
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, kde-format
 msgid "Swatch Group:"
 msgstr "Gruppo campioni:"
@@ -37718,49 +37717,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "Anonimo"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, kde-format
 msgid "Language"
 msgstr "Lingua"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr "Le novità in lingua inglese sono sempre aggiornate."
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, kde-format
 msgid "Forget \"%1\""
 msgstr "Dimentica «%1»"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr "È disponibile una nuova versione di Krita."
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, kde-format
 msgid "An error occurred during the update"
 msgstr "Si è verificato un errore durante l'aggiornamento"
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr "È richiesto il riavvio."
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr "Diventa un sostenitore!"
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr "I sostenitori ottengono pacchetti di pennelli e altro ancora."
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr "I contributi mantengono vivo lo sviluppo."
@@ -38342,7 +38341,7 @@ msgstr "Qualità"
 #: libs/ui/layerstyles/wdgInnerGlow.ui:88
 #, kde-format
 msgid "&Noise:"
-msgstr "&Disturbo"
+msgstr "&Disturbo:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QLabel, label_13)
@@ -38972,7 +38971,7 @@ msgid "Compact"
 msgstr "Compatta"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -40250,7 +40249,7 @@ msgstr ""
 "Premi «Ok» per creare uno spazio di colore RGB lineare intero a 8-bit o "
 "«Annulla» per tornare alla finestra delle impostazioni."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, kde-format
 msgid ""
@@ -40260,7 +40259,7 @@ msgstr ""
 "Impossibile salvare %1.\n"
 "Motivo: %2."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "
@@ -40391,7 +40390,7 @@ msgstr "Saturazione:"
 msgid "Mid-gray level:"
 msgstr "Livello mezzi grigi:"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -40400,7 +40399,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "Visualizzazione"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -40408,13 +40407,13 @@ msgstr "Visualizzazione"
 msgid "Thumbnails"
 msgstr "Miniature"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, kde-format
 msgid "Strokes"
 msgstr "Tratti"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, kde-format
 msgid "Strokes and Thumbnails"
 msgstr "Tratti e miniature"
@@ -40464,7 +40463,7 @@ msgctxt "%1 is the name of a brush engine"
 msgid "%1 Engine"
 msgstr "Motore %1"
 
-#: libs/ui/widgets/kis_preset_live_preview_view.cpp:266
+#: libs/ui/widgets/kis_preset_live_preview_view.cpp:267
 #, kde-format
 msgid "No Preview for this engine"
 msgstr "Nessuna anteprima per questo motore"
@@ -41323,37 +41322,37 @@ msgstr "Seleziona un file da caricare..."
 msgid "Select a directory to load..."
 msgstr "Seleziona una cartella da caricare..."
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, kde-format
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "Predefinito"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, kde-format
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "Colore"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "Aggiungi un nuovo gruppo"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "Gruppo di colori"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, kde-format
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "Nome"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -41406,7 +41405,7 @@ msgid "Reset angle"
 msgstr "Ripristina l'angolo"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, kde-format
 msgid "Load a palette"
 msgstr "Carica una tavolozza"
@@ -42110,75 +42109,6 @@ msgstr "&Unisciti a KDE"
 #, kde-format
 msgid "&Support KDE"
 msgstr "&Sostieni KDE"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr "Invia una segnalazione di errore"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-"L'applicazione per la quale vuoi inviare una segnalazione di errore; se non "
-"è quella giusta, usa la voce del menu Segnala un errore dell'applicazione "
-"corretta"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, kde-format
-msgid "Application: "
-msgstr "Applicazione: "
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr ""
-"La versione di questa applicazione - prima di inviare una segnalazione di "
-"errore, assicurati che non sia disponibile una versione più recente"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, kde-format
-msgid "Version:"
-msgstr "Versione:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr "nessuna versione impostata (errore del programmatore)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, kde-format
-msgid "OS:"
-msgstr "Sistema operativo:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-"<qt><p>Leggi <b><a href=\"https://docs.krita.org/en/untranslatable_pages/"
-"reporting_bugs.html\">questa guida</a></b> prima di segnalare errori.</"
-"p><p>Per inviare una segnalazione di errore, fai clic sul pulsante qui "
-"sotto. Si aprirà una finestra del browser all'indirizzo <a href=\"https://"
-"bugs.kde.org\">https://bugs.kde.org</a>, dove troverai un modulo da "
-"compilare.</p><p><b>Incolla le seguenti informazioni nella segnalazione di "
-"errore.</b></p></qt>"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, kde-format
-msgid "&Submit Bug Report"
-msgstr "Invia una &segnalazione di errore"
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -43989,10 +43919,9 @@ msgstr "Menu audio"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "Duration and timing menu"
-msgstr "Menu impostazioni animazione"
+msgstr "Menu durata e tempistica"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
@@ -45413,7 +45342,7 @@ msgstr "Visore:"
 #: plugins/dockers/lut/wdglut.ui:106
 #, kde-format
 msgid "Components:"
-msgstr "Componenti"
+msgstr "Componenti:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #. i18n: ectx: property (text), widget (QLabel, m_lblExposure)
@@ -45550,18 +45479,18 @@ msgstr "Modifica la tavolozza attuale"
 msgid "Save current palette"
 msgstr "Salva la tavolozza attuale"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, kde-format
 msgid "Export Palette"
 msgstr "Esporta tavolozza"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, kde-format
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "Tavolozza esportata correttamente"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
@@ -45570,7 +45499,7 @@ msgstr ""
 "Salva esplicitamente la tavolozza, azione eseguita anche automaticamente "
 "all'uscita di Krita."
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -46137,7 +46066,7 @@ msgstr "Spazio da liberare:"
 msgid "0 B"
 msgstr "0 B"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, kde-format
 msgid "Stopping recording"
 msgstr "Interruzione registrazione"
@@ -46881,13 +46810,13 @@ msgstr "Disponi per:"
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:167
 #, kde-format
 msgid "Rows"
-msgstr "Righe:"
+msgstr "Righe"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, boardLayoutComboBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:172
 #, kde-format
 msgid "Columns"
-msgstr "Colonne:"
+msgstr "Colonne"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, boardLayoutComboBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:182
@@ -49027,7 +48956,7 @@ msgctxt ""
 "comma separated search terms for the word-spacing property, matching is case-"
 "insensitive"
 msgid "word-spacing, tracking, white space,"
-msgstr "spaziatura-parole, tracciamento, spazio bianco"
+msgstr "spaziatura-parole, tracciamento, spazio bianco,"
 
 #: plugins/dockers/textproperties/qml/WritingMode.qml:12
 #, kde-format
@@ -49052,7 +48981,7 @@ msgctxt ""
 "comma separated search terms for the writing-mode property, matching is case-"
 "insensitive"
 msgid "writing-mode, horizontal, vertical, top-to-bottom"
-msgstr "modo-scrittura, orizzontale, verticale, da-alto-a-basso."
+msgstr "modo-scrittura, orizzontale, verticale, da-alto-a-basso"
 
 #: plugins/dockers/textproperties/qml/WritingMode.qml:77
 #, kde-format
@@ -51147,7 +51076,7 @@ msgid ""
 "or a custom QPixmap or QIcon, or None."
 msgstr ""
 "L'icona associata a questa azione. Viene mostrata affianco al testo nella "
-"barra del menu e nelle barre degli strumenti, se necessario. Una stringa per "
+"barra dei menu e nelle barre degli strumenti, se necessario. Una stringa per "
 "usare il sistema di caricamento delle immagini di KDE, una QPixmap o una "
 "QIcon personalizzata o niente."
 
@@ -52750,7 +52679,7 @@ msgstr "Scale wavelet:"
 #, kde-format
 msgctxt "action"
 msgid "Slope, Offset, Power Filter"
-msgstr "Filtro Inclinazione, Scostamento, Potenza..."
+msgstr "Filtro Inclinazione, Scostamento, Potenza"
 
 #: plugins/filters/asccdl/kis_asccdl_filter.cpp:31
 #, kde-format
@@ -53241,7 +53170,7 @@ msgstr "Mantieni la luminosità"
 #: plugins/filters/colorsfilters/wdg_desaturate.ui:39
 #, kde-format
 msgid "Desaturation method:"
-msgstr "Metodo di desaturazione"
+msgstr "Metodo di desaturazione:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioLightness)
 #: plugins/filters/colorsfilters/wdg_desaturate.ui:51
@@ -54390,7 +54319,7 @@ msgid "Steps"
 msgstr "Passi"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, kde-format
 msgid "Posterize"
 msgstr "Posterizza"
@@ -54622,12 +54551,12 @@ msgstr "Quadratini"
 #, kde-format
 msgctxt "action"
 msgid "Threshold Filter"
-msgstr "Filtro soglia "
+msgstr "Filtro soglia"
 
 #: plugins/filters/threshold/threshold.cpp:55
 #, kde-format
 msgid "&Threshold..."
-msgstr "&Soglia"
+msgstr "&Soglia..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/filters/threshold/wdg_threshold.ui:127
@@ -55450,7 +55379,7 @@ msgstr "Colori"
 #, kde-format
 msgctxt "Line color"
 msgid "Lines: "
-msgstr "Linee:"
+msgstr "Linee: "
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/generators/multigridpattern/wdgmultigridpatternoptions.ui:119
@@ -56678,7 +56607,7 @@ msgstr "IPTC"
 #: plugins/impex/jpeg/kis_wdg_options_jpeg.ui:294
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:1001
 #: plugins/impex/webp/kis_wdg_options_webp.ui:846
-#: plugins/metadata/xmp/kis_xmp_io.h:26
+#: plugins/metadata/xmp/kis_xmp_io.h:30
 #, kde-format
 msgid "XMP"
 msgstr "XMP"
@@ -57281,7 +57210,7 @@ msgstr ""
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:286
 #, kde-format
 msgid "Color profile"
-msgstr "Profilo del colore: "
+msgstr "Profilo del colore"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, forceCicpLossless)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:292
@@ -58783,8 +58712,8 @@ msgstr "Salva informazioni sullo spazio dei colori"
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
 #, kde-format
-msgid "Save CICP if possible"
-msgstr "Salva CICP, se possibile"
+msgid "Save only CICP if possible"
+msgstr "Salva solo CICP, se possibile"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -60699,7 +60628,7 @@ msgstr ""
 "spessore della pittura esistente, con particolare riguardo ai valori bassi."
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, kde-format
 msgid "Smudge Length"
 msgstr "Lunghezza dello sfumino"
@@ -61426,7 +61355,7 @@ msgstr "peso della pressione"
 #: plugins/paintops/hairy/wdghairyeoptions.ui:387
 #, kde-format
 msgid "Ink depletion curve weight"
-msgstr "peso della curva di esaurimento dell'inchiostro"
+msgstr "Peso della curva di esaurimento dell'inchiostro"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, bristleLengthSlider)
 #: plugins/paintops/hairy/wdghairyeoptions.ui:415
@@ -61438,7 +61367,7 @@ msgstr "peso della lunghezza delle setole"
 #: plugins/paintops/hairy/wdghairyeoptions.ui:443
 #, kde-format
 msgid "Bristle ink amount weight"
-msgstr "peso della quantità di inchiostro sulle setole"
+msgstr "Peso della quantità di inchiostro sulle setole"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useWeightCHBox)
 #. i18n: ectx: property (text), widget (QCheckBox, weightSaturationCBox)
@@ -62803,7 +62732,7 @@ msgid "Update Between Dabs"
 msgstr "Aggiorna tra le picchiettature"
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "Opaco"
@@ -62961,7 +62890,7 @@ msgstr "Trama->Motivo (anteprima di qualità bassa)"
 msgid "repeat"
 msgstr "ripeti"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, kde-format
 msgctxt "MyPaint option name"
 msgid "Basic"
@@ -63095,124 +63024,124 @@ msgstr "Ascensione"
 msgid "Radius Logarithmic"
 msgstr "Scala logaritmica del raggio"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, kde-format
 msgid "Hardness"
 msgstr "Durezza"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, kde-format
 msgid "Radius by Random"
 msgstr "Raggio per casualità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr ""
 "Raggio per casualità, considera la disattivazione dell'anteprima automatica"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, kde-format
 msgid "Anti Aliasing"
 msgstr "Anti-aliasing"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, kde-format
 msgid "Elliptical Dab Angle"
 msgstr "Pennellata ellittica: angolo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, kde-format
 msgid "Elliptical Dab Ratio"
 msgstr "Pennellata ellittica: proporzioni"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, kde-format
 msgid "Direction Filter"
 msgstr "Filtro direzione"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, kde-format
 msgid "Snap To Pixel"
 msgstr "Aggancia al pixel"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, kde-format
 msgid "Pressure Gain"
 msgstr "Guadagno pressione"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, kde-format
 msgid "Change Color H"
 msgstr "Cambia H colore"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, kde-format
 msgid "Change Color L"
 msgstr "Cambia L colore"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, kde-format
 msgid "Change Color V"
 msgstr "Cambia V colore"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, kde-format
 msgid "Change Color HSL S"
 msgstr "Cambia HSL S colore"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, kde-format
 msgid "Change Color HSV S"
 msgstr "Cambia HSV S colore"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, kde-format
 msgid "Colorize"
 msgstr "Colorizza"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, kde-format
 msgid "Posterization Levels"
 msgstr "Livelli di posterizzazione"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, kde-format
 msgid "Fine Speed Gamma"
 msgstr "Gamma velocità tratto fine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, kde-format
 msgid "Gross Speed Gamma"
 msgstr "Gamma velocità tratto spesso"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr "Lentezza velocità tratto fine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr "Lentezza velocità tratto spesso"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, kde-format
 msgid "Offset By Speed"
 msgstr "Scostamento per velocità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, kde-format
 msgid "Offset by Speed Filter"
 msgstr "Filtro di scostamento per velocità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr "Scostamento per casualità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
@@ -63220,92 +63149,92 @@ msgstr ""
 "Scostamento per casualità, considera la disattivazione dell'anteprima "
 "automatica"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, kde-format
 msgid "Dabs Per Basic Radius"
 msgstr "Pennellate per raggio di base"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, kde-format
 msgid "Dabs Per Actual Radius"
 msgstr "Pennellate per raggio effettivo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr "Pennellate al secondo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, kde-format
 msgid "Opaque Linearize"
 msgstr "Linearizza opacità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, kde-format
 msgid "Opaque Multiply"
 msgstr "Moltiplica opacità"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, kde-format
 msgid "Slow tracking per dab"
 msgstr "Tracciamento lento per pennellata"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, kde-format
 msgid "Slow Tracking"
 msgstr "Tracciamento lento"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, kde-format
 msgid "Tracking Noise"
 msgstr "Disturbi di tracciamento"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, kde-format
 msgid "Smudge"
 msgstr "Sfumino"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, kde-format
 msgid "Smudge Radius Log"
 msgstr "Registro del Raggio dello sfumino"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, kde-format
 msgid "Smudge Length Multiplier"
 msgstr "Moltiplicatore lunghezza dello sfumino"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, kde-format
 msgid "Smudge Bucket"
 msgstr "Barattolo sfumino"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, kde-format
 msgid "Smudge Transparency"
 msgstr "Trasparenza sfumino"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, kde-format
 msgid "Stroke Duration log"
 msgstr "Registro della Durata del tratto"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, kde-format
 msgid "Stroke Holdtime"
 msgstr "Tempo di mantenimento del tratto"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, kde-format
 msgid "Stroke Threshold"
 msgstr "Soglia del tratto"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, kde-format
 msgid "Custom Input"
 msgstr "Ingresso personalizzabile"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, kde-format
 msgid "Custom Input Slowness"
 msgstr "Lentezza dell'ingresso personalizzabile"
@@ -64161,7 +64090,7 @@ msgstr "Profondità di colore:"
 
 #: plugins/python/colorspace/uicolorspace.py:73
 msgid "Color profile:"
-msgstr "Profilo del colore: "
+msgstr "Profilo del colore:"
 
 #: plugins/python/colorspace/uicolorspace.py:140
 msgid "The selected documents have been converted."
@@ -64341,6 +64270,10 @@ msgstr ""
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:304
 msgid "ACBF UID:"
 msgstr "UID ACBF:"
+
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+msgid "Version:"
+msgstr "Versione:"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 msgid "Version history:"
@@ -64698,7 +64631,7 @@ msgstr "Fotografia"
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:235
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 msgid "Editor"
-msgstr "Redattore capo:"
+msgstr "Redattore capo"
 
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:235
 msgid "Assistant Editor"
@@ -65302,7 +65235,7 @@ msgstr "Centimetro"
 
 #: plugins/python/comics_project_management_tools/comics_template_dialog.py:33
 msgid "millimeter"
-msgstr "Millimetro"
+msgstr "millimetro"
 
 #: plugins/python/comics_project_management_tools/comics_template_dialog.py:81
 msgid "Add new Template"
@@ -65446,7 +65379,7 @@ msgstr "Grafico della copertina"
 
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 msgid "Copyright holder"
-msgstr "Detentore del copyright "
+msgstr "Detentore del copyright"
 
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 msgid "Creator"
@@ -66659,8 +66592,8 @@ msgid "Calligraphy"
 msgstr "Calligrafia"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, kde-format
 msgid "Freehand Brush Tool"
 msgstr "Strumento pennello a mano libera"
@@ -67038,97 +66971,92 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "Tratto pennello a mano libera"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, kde-format
-msgid "Sample Count at Max Speed:"
-msgstr "Conteggio campioni alla velocità massima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, kde-format
-msgid "Sample Count at Min Speed:"
-msgstr "Conteggio campioni alla velocità minima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, kde-format
-msgid "Distance at Max Speed:"
-msgstr "Distanza alla velocità massima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, kde-format
-msgid "Distance at Min Speed:"
-msgstr "Distanza alla velocità minima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "Nessuna"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "Di base"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "Pesata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "Stabilizzatore"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "Pixel"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, kde-format
 msgid "Brush Smoothing:"
 msgstr "Smussatura pennello:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, kde-format
+msgid "Distance at Max Speed:"
+msgstr "Distanza alla velocità massima:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, kde-format
+msgid "Distance at Min Speed:"
+msgstr "Distanza alla velocità minima:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, kde-format
+msgid "Sample Count:"
+msgstr "Conteggio campioni:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
 msgid "Delay:"
 msgstr "Ritardo:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr "Ritarda il tratto del pennello per creare una linea più smussata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr "Raggio dove il pennello è bloccato"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, kde-format
 msgid "Finish line:"
 msgstr "Linea di fine:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, kde-format
 msgid "Stabilize Sensors:"
 msgstr "Stabilizza sensori:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, kde-format
 msgid "Stroke Ending:"
 msgstr "Fine del tratto:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, kde-format
 msgid "Smooth Pressure"
 msgstr "Pressione smussata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -67139,38 +67067,38 @@ msgstr ""
 "visivamente costante la distanza, qualsiasi sia il livello di ingrandimento "
 "scelto"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, kde-format
 msgid "Scalable Distance"
 msgstr "Distanza scalabile"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, kde-format
 msgid "Snap to Assistants"
 msgstr "Aggancia ad assistenti"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, kde-format
 msgid "You need to add Assistants before this tool will work."
 msgstr "Devi aggiungere degli assistenti affinché questo strumento funzioni."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, kde-format
 msgid "Assistant Magnetism"
 msgstr "Magnetismo assistente"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, kde-format
 msgid "Magnetism:"
 msgstr "Magnetismo:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, kde-format
 msgid "Snap to Single Line"
 msgstr "Aggancia alla singola linea"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -67180,13 +67108,13 @@ msgstr ""
 "Permette un solo aggancio a una singola linea assistente, in modo da "
 "prevenire confusione tra gli agganci quando usi infiniti assistenti."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, kde-format
 msgid "Snap Eraser"
 msgstr "Aggancio gomma"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -67650,7 +67578,7 @@ msgstr ""
 #: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
 #, kde-format
 msgid "Selection Mode"
-msgstr "Modalità di selezione:"
+msgstr "Modalità di selezione"
 
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 msgctxt "(qtundo-format)"
@@ -67816,7 +67744,7 @@ msgstr "Campiona il livello attuale"
 #: plugins/tools/basictools/wdgcolorsampler.ui:175
 #, kde-format
 msgid "Radius: "
-msgstr "Raggio:"
+msgstr "Raggio: "
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, radius)
 #: plugins/tools/basictools/wdgcolorsampler.ui:194
@@ -68889,7 +68817,7 @@ msgstr "Selezione magnetica"
 #, kde-format
 msgctxt "Filter radius in Magnetic Select Tool settings"
 msgid "Filter Radius: "
-msgstr "Raggio del filtro:"
+msgstr "Raggio del filtro: "
 
 #: plugins/tools/selectiontools/KisToolSelectMagnetic.cc:743
 #, kde-format
@@ -70541,7 +70469,7 @@ msgstr ""
 #: plugins/tools/tool_lazybrush/kis_tool_lazy_brush_options_widget.cpp:117
 #, kde-format
 msgid "Gap close hint: "
-msgstr "Suggerimenti chiusura spazio:"
+msgstr "Suggerimenti chiusura spazio: "
 
 #: plugins/tools/tool_lazybrush/kis_tool_lazy_brush_options_widget.cpp:120
 #, kde-format
@@ -70776,10 +70704,9 @@ msgstr "Mantieni le proporzioni"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "Movimento irregolare"
+msgstr "Limita il movimento"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
@@ -70856,7 +70783,7 @@ msgid ""
 "them to be transformed "
 msgstr ""
 "Saranno trasformati anche i sottolivelli invisibili. Blocca i livelli se non "
-"vuoi che vengano trasformati"
+"vuoi che vengano trasformati."
 
 #: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, kde-format
@@ -71820,6 +71747,63 @@ msgstr ""
 "Alterna tra intervallo intero e subintervallo.\n"
 "Intervallo intero: [%1, %2]\n"
 "Subintervallo: [%3, %4]"
+
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "Segnalazione errori"
+
+#~ msgid "Submit Bug Report"
+#~ msgstr "Invia una segnalazione di errore"
+
+#~ msgid ""
+#~ "The application for which you wish to submit a bug report - if incorrect, "
+#~ "please use the Report Bug menu item of the correct application"
+#~ msgstr ""
+#~ "L'applicazione per la quale vuoi inviare una segnalazione di errore; se "
+#~ "non è quella giusta, usa la voce del menu Segnala un errore "
+#~ "dell'applicazione corretta"
+
+#~ msgid "Application: "
+#~ msgstr "Applicazione: "
+
+#~ msgid ""
+#~ "The version of this application - please make sure that no newer version "
+#~ "is available before sending a bug report"
+#~ msgstr ""
+#~ "La versione di questa applicazione - prima di inviare una segnalazione di "
+#~ "errore, assicurati che non sia disponibile una versione più recente"
+
+#~ msgid "no version set (programmer error)"
+#~ msgstr "nessuna versione impostata (errore del programmatore)"
+
+#~ msgid "OS:"
+#~ msgstr "Sistema operativo:"
+
+#~ msgid ""
+#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
+#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
+#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
+#~ "p><p><b>Please paste the following information into the bug report!</b></"
+#~ "p></qt>"
+#~ msgstr ""
+#~ "<qt><p>Leggi <b><a href=\"https://docs.krita.org/en/untranslatable_pages/"
+#~ "reporting_bugs.html\">questa guida</a></b> prima di segnalare errori.</"
+#~ "p><p>Per inviare una segnalazione di errore, fai clic sul pulsante qui "
+#~ "sotto. Si aprirà una finestra del browser all'indirizzo <a href=\"https://"
+#~ "bugs.kde.org\">https://bugs.kde.org</a>, dove troverai un modulo da "
+#~ "compilare.</p><p><b>Incolla le seguenti informazioni nella segnalazione "
+#~ "di errore.</b></p></qt>"
+
+#~ msgid "&Submit Bug Report"
+#~ msgstr "Invia una &segnalazione di errore"
+
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "Conteggio campioni alla velocità massima:"
+
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "Conteggio campioni alla velocità minima:"
 
 #~ msgid "Onion skins menu"
 #~ msgstr "Menu bucce di cipolla"
